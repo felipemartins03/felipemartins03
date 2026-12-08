@@ -2,7 +2,8 @@
 
 **` Desenvolvedor Full-Stack`**
 
-Me chamo Felipe Martins dos Santos, tenho 21 anos, sou Técnico em Informática formado pelo Senac Santana e, atualmente, curso Ciência da Computação na FECAP. Nos últimos tempos, tenho concentrado meus estudos em Inteligência Artificial e Computação em Nuvem, áreas que me instigam pela inovação constante e pelo impacto transformador que exercem na sociedade. Ao longo da minha trajetória, tive a oportunidade de desenvolver projetos em desenvolvimento web, mobile e de software, experiências que contribuíram para minha formação como desenvolvedor.
+Acabo de concluir o bacharelado em Ciência da Computação e estou encerrando uma etapa muito importante: 1 ano e 3 meses de estágio na área de dados da Vivo. Nesse período, trabalhei diretamente na extração, tratamento e análise de informações para estruturar relatórios e indicadores que apoiam as entregas da área.
+Agora, estou pronto para dar o próximo passo na carreira e aberto a oportunidades como Analista Júnior.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ifelipemartins/">
